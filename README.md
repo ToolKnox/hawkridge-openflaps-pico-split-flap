@@ -181,6 +181,8 @@ the display works fully without it.
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-openflaps-pico-split-flap/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=openflaps-pico-split-flap)
 - [Bill of Material (PDF)](docs/OpenFlaps%20Pico%20W%20Split-Flap%20Display%2C%204%20Characters%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/OpenFlaps%20Pico%20W%20Split-Flap%20Display%2C%204%20Characters%20-%20remix%20-%20Build%20Guide.pdf)
 
