@@ -1,0 +1,2584 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/ivan-marchand/openflaps",
+ "commit": "451fa3c04ff3a158d815c50dc3cd127877da78ef",
+ "tree": "21251d8291b7b0a204c857463b1bbe4ae72bca97",
+ "commit_date": "2026-12-06T04:36:02Z",
+ "repos": [
+  {
+   "repo": "https://github.com/ivan-marchand/openflaps",
+   "commit": "451fa3c04ff3a158d815c50dc3cd127877da78ef",
+   "tree": "21251d8291b7b0a204c857463b1bbe4ae72bca97",
+   "commit_date": "2026-12-06T04:36:02Z",
+   "subdir": ".",
+   "excluded_reason": "CI workflows and the AI-assistant notes file are developer tooling, not needed to build the display"
+  }
+ ],
+ "files": [
+  {
+   "path": ".gitignore",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1134,
+   "git_blob_sha": "45bc4eb8b4d6f7e8020f55c8d14c1586d101c370",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f2a78b710fefdafcb2014c80006e62ed917feb55b4214c7f84cf60525fddb12"
+  },
+  {
+   "path": "LICENSE",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1070,
+   "git_blob_sha": "e004e49b4fdea865ddc03ee1986d064c051d31f2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70964d4c5cbaddc89de86be7777b3cd31e3a35fec56d118f4904fbed542ede3d"
+  },
+  {
+   "path": "README.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6358,
+   "git_blob_sha": "d9ca77cfdeef0bae6c59cf3f9d4f8584ddbb095c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6eda0038a2be10bc7c03b25074ff47a6347df178daccdc0badc4c47d1efa0ea4"
+  },
+  {
+   "path": "firmware/attiny84/INSTALL-attiny84.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 9682,
+   "git_blob_sha": "59c61e37b5831e97852e5a098f40f4f83e61653e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0b544277265c23a22b91ec0430e070d5847c5bd1936026d5ef13bdbb27627fd1"
+  },
+  {
+   "path": "firmware/attiny84/check-cxx11.sh",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1337,
+   "git_blob_sha": "b109d2cce3cf2100d8af356db67a60bce499aa40",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "553e5d87c6325101bfc43991f377a5c86856ec89cf94e93ad0e00fc10455167a"
+  },
+  {
+   "path": "firmware/attiny84/sim/Arduino.h",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1401,
+   "git_blob_sha": "a6dc18dfc1e12dcd55ac6cb1c788f2c759524e26",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1f8914b1d10dac098416b20d388467ac2f05869adf71f4c688f3fd7fec2ac72a"
+  },
+  {
+   "path": "firmware/attiny84/sim/INSTALL-sim.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 8812,
+   "git_blob_sha": "e749b5ff973ba4ae7970c4c1f036981f0a33530c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d853069ffc995cfe73e69791e14a8cf5d03bfbb0c6ea9a34b11a84bf51d81704"
+  },
+  {
+   "path": "firmware/attiny84/sim/build.sh",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1008,
+   "git_blob_sha": "e48630a06a1fdfaf95c66c905423bdb5483f0851",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "54863fdd127585a528ab6e39b3bd64608e7473181a42a5abadbd76a52be7fd0c"
+  },
+  {
+   "path": "firmware/attiny84/sim/main.cpp",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6994,
+   "git_blob_sha": "d0fb6ca5c274f830d09aa08fba9c1591b0f1c517",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "43088687dbf7bc6de9ec6ea8930c3304aa782df251bf733ee6c8f6b0104c24bb"
+  },
+  {
+   "path": "firmware/attiny84/sim/test_smoke.mjs",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7291,
+   "git_blob_sha": "76469d8b8060f18c182c62bcc88d77a3fb3a56ee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fdd0f9601d3a08e3cd08efe326be7c0e12cb4756ec6192080fc5173e7ceab83"
+  },
+  {
+   "path": "firmware/attiny84/sim/web/.gitkeep",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "firmware/attiny84/sim/web/_sfd.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1241,
+   "git_blob_sha": "2e28c24a96c4f523236c183e8f1720af4f6c2114",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9377c47cd83ae799095d685d42e86acd900aabb4184679f467315220ea3f6ae2"
+  },
+  {
+   "path": "firmware/attiny84/sim/web/index.html",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3299,
+   "git_blob_sha": "28541b037053a42bb1d15457292383912acda5ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "618c801a2ac89aa691bb80af1cc6f07cc5df0819196530b6d2c3fae3019ef90c"
+  },
+  {
+   "path": "firmware/attiny84/sim/web/sim.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1636,
+   "git_blob_sha": "70325c30ba0742a92b2a01506a8b231d0d0220c3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0ada52d5eabe4f6fd4183a26952c0991211ae575ffd59d399ca0fa91074dc5d3"
+  },
+  {
+   "path": "firmware/attiny84/sim/web/sim.js",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 10300,
+   "git_blob_sha": "27226d3ea0e6d9021bb83ed2faf5bb9d0a9474fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "21a4a9e02d952c943171cd719f0811c4f2187000302ec38ad7d768fa0a80e883"
+  },
+  {
+   "path": "firmware/attiny84/split_flap_display_async/attiny_protocol.h",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 4211,
+   "git_blob_sha": "35375bc9b9f92c456a93e9e7bc58e7197c78590f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db00b72f3bd2bba8ef9848bbefa511597e835ac23c2694ba9413cea927616961"
+  },
+  {
+   "path": "firmware/attiny84/split_flap_display_async/split_flap_controller.h",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 15549,
+   "git_blob_sha": "7721dda7a40bfe55ded373de13f36a11f157a5a4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c78f440a2b4c070982e76d033d47eff292de5ec1f9c11cab6f833edebb0a8da5"
+  },
+  {
+   "path": "firmware/attiny84/split_flap_display_async/split_flap_display_async.ino",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7634,
+   "git_blob_sha": "736163529d9c7dcbb30f35b2a40b53ddc0f410c4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7488b6c35984ad94d03933787bb210b50abb5c352f8436bae0552598e04780bf"
+  },
+  {
+   "path": "firmware/attiny84/test-host/README.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1280,
+   "git_blob_sha": "9513164081d8c94427969c98b887da9259c31fdb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ce6db9b005598167e4ef6c5e140971feee8040c640f2b3dc6bbb7bebf9521f03"
+  },
+  {
+   "path": "firmware/attiny84/test-host/platformio.ini",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 698,
+   "git_blob_sha": "a4e41fdf65a0938dcd5ea672beb2cfe81a3ebf59",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba62e33681f40e02fa6fc43af013cba2c1b27d1ea9dbc0ad7603913dd0941974"
+  },
+  {
+   "path": "firmware/attiny84/test-host/test/helpers.h",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1589,
+   "git_blob_sha": "78acd3bd8a7a3c2048666df69189c7119f41206f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d2c5708d5d7df5cf701f29f3e9bfcccd88308f488ab999cb17eb448a911db750"
+  },
+  {
+   "path": "firmware/attiny84/test-host/test/test_controller/test_main.cpp",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 14763,
+   "git_blob_sha": "69d7982861abdf5d9f3f8361f3cea7f31c14faa3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "990c873acb184f499193e739a01cd417103f097bd711aac900c6df60bbb8b5da"
+  },
+  {
+   "path": "firmware/attiny84/test-host/test/test_protocol/test_main.cpp",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7995,
+   "git_blob_sha": "78c8f0282f7a5847612b2038be5bec8e5a341e38",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "895c09fbcdc0a7d92c8cb33119140e58767dc167ed1ab7158de33211967cb718"
+  },
+  {
+   "path": "firmware/attiny84/test-host/test/test_smoke/test_main.cpp",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 255,
+   "git_blob_sha": "e00bcaa37d42ea654b2aa084728d42979de813d8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e01fe6924ff8861790b2db8bae214c45f07b2e0f8f8cafdab97b2edf36045a6c"
+  },
+  {
+   "path": "firmware/attiny84/test-host/test/test_stepper/test_main.cpp",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3027,
+   "git_blob_sha": "f35cc40fad6de1105c1d7a8c45d8cd259df9eb9b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "469fd41d666a7f5b994c03ebf2074741c328477c25ef236ff664e97d4e8d5e0c"
+  },
+  {
+   "path": "firmware/attiny84/upload.sh",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5291,
+   "git_blob_sha": "59dae9b0f9c8b224fb9e7feafa408e45f7d5aec5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c3b87c61858d9c76755c00eb1cb409b9a590b6780611d560e403ec764b67f20c"
+  },
+  {
+   "path": "firmware/pico/INSTALL-pico.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5010,
+   "git_blob_sha": "4212593c0213d5062ed4a8c8d8fb3594ca043c0a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eab61884d9dd0193018f392c34b8e4d333e8c8d2886301e1e28268ccbfa31850"
+  },
+  {
+   "path": "firmware/pico/app.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 94593,
+   "git_blob_sha": "8172e17af36bd68492282b71dd5ba32dceb54f90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "26b122b753e7324cb8fc230061a09c6ef691595590056ef5ef27124021f54222"
+  },
+  {
+   "path": "firmware/pico/assets/index.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6662,
+   "git_blob_sha": "95a982236f18988dc4ffbaca4bc53f0d0af83157",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7762f0caebedc9853716dfc86a8f36e78b10b285682c52a55bb6334407349426"
+  },
+  {
+   "path": "firmware/pico/assets/index.js",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 47608,
+   "git_blob_sha": "167946ad963076a2df5f4c97789e132dde5b652d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f3f881d7a931d50b03a5ca61194428ff5df93d74afa7ac169b051b80abc16a8"
+  },
+  {
+   "path": "firmware/pico/bme280.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 4737,
+   "git_blob_sha": "4949d29f9629cd7c56a12281f355122a9ea80767",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8596671da9c1d024d1358ef3b9fdb081152b8d7a1962576325cad7367aebc68d"
+  },
+  {
+   "path": "firmware/pico/deploy.sh",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 8837,
+   "git_blob_sha": "43032b9d6960c78ff7613f4c6a9ad5a6bf9bdfd6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11d6bb065655bc5c3711a94386218566d940daa1fb244a864fef1b0969f7c6f7"
+  },
+  {
+   "path": "firmware/pico/favicon.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 359,
+   "git_blob_sha": "736067ed6830c7e082bbaf19c0ad0624be2fe83d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dd17b5e63f0ee9c0a55436061c38437b36a6e89af223f34ec9956b582839d50"
+  },
+  {
+   "path": "firmware/pico/index.html",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 440,
+   "git_blob_sha": "3b1307083544de846943b4d0a1ff0c40cf687ac9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7bf304f74adcdb580b2fc34d13e0ac431cbb09e8332835cb3e3d01a516497b1a"
+  },
+  {
+   "path": "firmware/pico/layout.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 13992,
+   "git_blob_sha": "f36b0272d3fcd148b79c1a64a7212961fd8839a5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "14ff5cd257dd15fb337c3232baa49a0cc0d43ebdc0650743f1703402cca97c26"
+  },
+  {
+   "path": "firmware/pico/main.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 221,
+   "git_blob_sha": "fc3470bb2b3fc34a4d9b8043bd9cc28103d5d378",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c02d2d86c804f5ef10f8439b7c6c1fb493b83f4950534e3123196a8b6b89ee81"
+  },
+  {
+   "path": "firmware/pico/refresh.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2575,
+   "git_blob_sha": "1841495815d145d7065c45627581e716a64eb620",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "382a9e455f95885ec41ea213e4fb24e2b5531f38548fa8647e26ee55e8ea3e01"
+  },
+  {
+   "path": "firmware/pico/reminders.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 13867,
+   "git_blob_sha": "7d44817ec8468f8178eb37555ee8fc82893fa90a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8815fa7674cca84706b363d81ccd7b494b61762e3af723c639d7b30a8439dd2f"
+  },
+  {
+   "path": "firmware/pico/setup.html",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 985,
+   "git_blob_sha": "b98326d39d1fa15596f0a380ee12ba68fc79e697",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "29eca2456871a5fd327db48622ba8d59b0d0fd42ec67662137dac11e44637499"
+  },
+  {
+   "path": "firmware/pico/test/test_bme280.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5415,
+   "git_blob_sha": "1dbc973cd8b3f3dd8568930105185c9f134bc476",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "998e6e9c0c73b6026ef730e3d80b60c2809da1dc1a4da6bdd8a5acf730216df6"
+  },
+  {
+   "path": "firmware/pico/test/test_layout_fields.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3382,
+   "git_blob_sha": "7c06172c9bcf754b7aaa8907d81168079b2af0f9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f57711557ba35cf3606e838b3938e4f63ba92c52725009340019d58b86fdfa5a"
+  },
+  {
+   "path": "firmware/pico/test/test_layout_sensor.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3198,
+   "git_blob_sha": "24e6f5ea775d33d96dbba482ccfbee21754045b3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0e3e73b50388cae12c8349c736c3f5bef36bb47e6878cb8dbcde51638f26f8e5"
+  },
+  {
+   "path": "firmware/pico/test/test_layout_widths.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2479,
+   "git_blob_sha": "c95d6124fcb88b801b0483540f102cbd549f659f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "61a3d4980ec5d1e1017d9e9bdd163fbc052c7065477a2b2541107944bd00e78d"
+  },
+  {
+   "path": "firmware/pico/test/test_refresh.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3983,
+   "git_blob_sha": "8865e45ec7b563aec34247d883a81d64893348a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "914d669b2eef63545e7e5f7dec2f3e3f674a4f560685b4169edb96309936cf2a"
+  },
+  {
+   "path": "firmware/pico/test/test_reminders.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 13334,
+   "git_blob_sha": "d554072bb750d7d21479e3df6c4dea28a2e25425",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dc6e973aade16c93d63240464295ccd9e1887b2e473d5f32e70ea03c57ae034f"
+  },
+  {
+   "path": "firmware/pico/test/test_tz.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2844,
+   "git_blob_sha": "d82e5da170e8b1284ae7a5b6be395054b692ac97",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c9a502fde6e8cb6f070d9ed0751c2f6f8d6f1accfbbd7402fc85845a8a0a493"
+  },
+  {
+   "path": "firmware/pico/tz.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6486,
+   "git_blob_sha": "73ffcb9cb6b301ffd235dc0a71f38559231944da",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b07915c794ec355dd934b33acf0e2729fd0b5c9aace6d5ee3977d99f59ce92af"
+  },
+  {
+   "path": "frontend/.gitignore",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 253,
+   "git_blob_sha": "a547bf36d8d11a4f89c59c144f24795749086dd1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8"
+  },
+  {
+   "path": "frontend/index.html",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 360,
+   "git_blob_sha": "480f038fb01508e313c67d3d913e405f7ea7adca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a508f2fd19e934b7a53b3452888b57a76f78a0e8327697e56217fa4aec10d0d7"
+  },
+  {
+   "path": "frontend/package-lock.json",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 68696,
+   "git_blob_sha": "17aacf73b06cb3ab033af9a2ea2a2b463a1e0ddd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "01c63cd989b99b18ea370c3bcee24eaf8bf0f5f9e666b9aaf76374d3e5292165"
+  },
+  {
+   "path": "frontend/package.json",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 571,
+   "git_blob_sha": "6571660a90412378a62fb8d3aec4eae08525b41c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c722037c8f42a3d4eb13147cdf619257a859adec4c66e9e49189a3307e83f724"
+  },
+  {
+   "path": "frontend/public/favicon.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 359,
+   "git_blob_sha": "736067ed6830c7e082bbaf19c0ad0624be2fe83d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dd17b5e63f0ee9c0a55436061c38437b36a6e89af223f34ec9956b582839d50"
+  },
+  {
+   "path": "frontend/public/vite.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1497,
+   "git_blob_sha": "e7b8dfb1b2a60bd50538bec9f876511b9cac21e3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a748afd443918bb16591c834c401dae33e87861ab5dbad0811c3a3b4a9214fb"
+  },
+  {
+   "path": "frontend/src/api.js",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2819,
+   "git_blob_sha": "6b1fc77a9026a122f631e6b634797452a821fd2b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "841f61566f08b2afe7681f87936e48b57062ef2a01f12955850344eb590f4044"
+  },
+  {
+   "path": "frontend/src/app.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 316,
+   "git_blob_sha": "088ed3ace55196332f587b0aa5e35a77ee9ef3c8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0662406f7ea3f581b2fa0a700c622a16dae7cd0ab08c92ccecb4e69d50be4ab0"
+  },
+  {
+   "path": "frontend/src/app.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 935,
+   "git_blob_sha": "ae740817d008cb45fa1381cd72984b0f54584f0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c6cbab4336f9ce4b7ad8f99ad969b9f850086c60b4620fa947eccc532154fe37"
+  },
+  {
+   "path": "frontend/src/assets/preact.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1591,
+   "git_blob_sha": "908f17def0b5a4d58903b35009c8946d214a2d80",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "48177e6fc4ded13c83c10fc748f80fc7e83efc6ef7b7eb9ebc095386d67f9bc7"
+  },
+  {
+   "path": "frontend/src/assets/wordmark.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3529,
+   "git_blob_sha": "6ca2bdd780e4bb0a3f6f3442aac50e91ff7e06e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dcd21ebc0e768b03d6d2da9b749f14c5eec437f50d72ffe3066e3b69aee5537d"
+  },
+  {
+   "path": "frontend/src/components/SplitFlapDisplay.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1929,
+   "git_blob_sha": "72ff94072ec687bd5a28060dfd72ca89dc2893d8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f247182659a43e851b081e7693c8bc44aa76994fe5d7e24e6a19af108093be4f"
+  },
+  {
+   "path": "frontend/src/components/SplitFlapDisplay.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1323,
+   "git_blob_sha": "22aca130c5e9e1404ecfe6b1258fee3d06d9e830",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2d2bb20ce49813d14365b7ef2b40d396b57162806f21bb1b406dd3ec7f3a9362"
+  },
+  {
+   "path": "frontend/src/index.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 212,
+   "git_blob_sha": "9f10e41bb2e1d6515cd43d8f7ed299e32fcf2c98",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82ec3bd3c1c2cec0951c2c7237e24e5d33b6a4da2cea28e67cc2694cb7f47317"
+  },
+  {
+   "path": "frontend/src/main.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 134,
+   "git_blob_sha": "26b04677214d6497d82ab9e7e939ca8688b8468c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "92a3e7a92897ab21facb9faf506042aea2d616dd1b6cc23acef271cc973625e6"
+  },
+  {
+   "path": "frontend/src/moduleFaults.js",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 430,
+   "git_blob_sha": "3a0734ce4574701288a3681ec4635853faf1b366",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b71709df3852faebbfef1d391cbcd93e488fd3c6e7e8ed25162ada037858c9f0"
+  },
+  {
+   "path": "frontend/src/pages/ControlPage.css",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7150,
+   "git_blob_sha": "2d7abf95cddaef2d8d9a40a7eae626f705a7272a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42ad1b71be327056e2b92cb4a7e5f80dd5a2a5885ae89aef48952647be06b585"
+  },
+  {
+   "path": "frontend/src/pages/ControlPage.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6043,
+   "git_blob_sha": "94d65c9b9257b8e5070a633dbf8d9c7ac35fd1b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f58a3be7bffac6ca9489c876cb3cf22707788c88fd320c44350d389cd142775"
+  },
+  {
+   "path": "frontend/src/pages/ModulesPage.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5860,
+   "git_blob_sha": "1d3b7f5f9991e2c306ec48397e275b566fba505c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4b2e82bcabbbd226b18004602aed7a53e99f70b459487f748eda8a8b4656a0ab"
+  },
+  {
+   "path": "frontend/src/pages/RemindersPage.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 9468,
+   "git_blob_sha": "01089d93c30c76e2b36df4482db536a2d6e67411",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1f4821789b39460420aa64f332c85dd8914f283cfe55951cc46a27c2027f4917"
+  },
+  {
+   "path": "frontend/src/pages/SetupPage.jsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 18332,
+   "git_blob_sha": "96830c167e3c3d977b0b5196a9d7cb65aa4c9ea7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1ce096ea9ff30f3c029bc05c3faa856fc41a5a194f02e0fe23fb4c8d603bcb5"
+  },
+  {
+   "path": "frontend/vite.config.js",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 350,
+   "git_blob_sha": "2030b0f45ad42ea81838d3ea23ab59c9287c7f8c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0290f767f9ab83453eb81b63b53f000b5bf47c83f2ac9ce92d43695b40f494d5"
+  },
+  {
+   "path": "hardware/pcb/README.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 4718,
+   "git_blob_sha": "64a77a6b113cf60588cbb7ad64625d12b5a9950e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d9a0a8b287726b4e72e4103159cda9fd01735976f5f5fdc27c201c54d2f68b7"
+  },
+  {
+   "path": "hardware/pcb/controller/BOM_PCB_Controller.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1069,
+   "git_blob_sha": "813630a70911f325812070ead365790df84447bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "621a1fbdc163a8a1a5161bc3975df84dd3bda839ac20ce55a10dee54a80cac5a"
+  },
+  {
+   "path": "hardware/pcb/controller/BOM_PCB_Controller.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7691,
+   "git_blob_sha": "8a8cabaa3b35d6283424e6b21ec38a51db8f07ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d1b7687c6d3b0503050f1b43edfeccc9ea7413320f00a1d1fc9afde953f4901"
+  },
+  {
+   "path": "hardware/pcb/controller/Gerber_PCB_Controller.zip",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 40408,
+   "git_blob_sha": "8893356ad2ae52b6e7d774e2abd6ccf528e9c452",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "81a65597dd7be282c80aeecbc4dbde8d054e0e7e15c236a7be909ffd25e59898"
+  },
+  {
+   "path": "hardware/pcb/controller/PickAndPlace_PCB_Controller.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1492,
+   "git_blob_sha": "6df9ab3fc14d07a3e67cd80de7687c07e89dfa3f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "adbf9d780a534ed1994b203406d3fb8beb406a657d88e2197b7cacb91ed2a6c8"
+  },
+  {
+   "path": "hardware/pcb/controller/PickAndPlace_PCB_Controller.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7839,
+   "git_blob_sha": "1b64f68b82c4a02dda7e7b508940b8f6ffcaa207",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ecf7a10791aeca7176f5cff964da0d5cc94d3620ca78e2e64065e2f15a327fd8"
+  },
+  {
+   "path": "hardware/pcb/controller/Render_PCB_Controller.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 244835,
+   "git_blob_sha": "30e760c3f61756243eea2af28536784d8df11b8f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba8b0b0989a05ce108c846c1adff2eb2fa93617b2633fca01cab067b1446fec2"
+  },
+  {
+   "path": "hardware/pcb/controller/Schematic_PCB_Controller.pdf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 73334,
+   "git_blob_sha": "0686e5b3aedb0b58bff2d0c526855f6109f18c52",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dfc50900b658137e0b95f8b8219f23ac73e0bc9b73c405b0c38126f03675d8b1"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/BOM_PCB_Daisy_Chain.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 535,
+   "git_blob_sha": "d5cc4435f87713c104146b4ce9a12e882b81d0c8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5add29b1f79019f5e140d034f72407f7e91c0dfb766de7b30a10fb4aed104155"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/BOM_PCB_Daisy_Chain.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7076,
+   "git_blob_sha": "40505e1705cab5d87b0ec1deac245c6fbcf227c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b2fd9b3d575ba649f9de5dadc2d3fbde7e76cb9132323c7e66975762de90ea7"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/Gerber_PCB_Daisy_Chain.zip",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 33561,
+   "git_blob_sha": "81da90e1cedb8a1db29fb70cdb7ec6e7f985d7c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10455bd0c6fb9f5ac99f055f071b378ad36c7d1a30da370d7a6519c8a6e74ce6"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/PickAndPlace_PCB_Daisy_Chain.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1160,
+   "git_blob_sha": "c2e0097f90efe181ab5028de4c434c826a3d0799",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64ae96598fb57e8447c4f52b5c4eab1c825297ecad621c47ffd4f1de97690194"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/PickAndPlace_PCB_Daisy_Chain.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7342,
+   "git_blob_sha": "a364870ce71ecf1af2168fb9ef57f47c6a084490",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2a9a054e327b223fca1986f9072522781a94b75cb56f3e5cf07f831afa54195d"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/Render_PCB_Daisy_Chain_bottom.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 46248,
+   "git_blob_sha": "6ff3deedafeb0e3e314012582657be911d8c2a22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f072173692c6755da48bd602b5928b90761590411cc3bf5a69f5b5f191afec59"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/Render_PCB_Daisy_Chain_top.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 64313,
+   "git_blob_sha": "0817a997992cff584f0db20418d2b3814ad54c4d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1d173238d6294806b51dba284468a4a2dbc08a2a49d3fed21af809060fd31d8b"
+  },
+  {
+   "path": "hardware/pcb/daisy-chain/Schematic_PCB_Daisy_Chain.pdf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 46066,
+   "git_blob_sha": "eaed516fb21e206a869fdc63b266eff6e934c60b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9b74ae33d5d719bb42b8ca33371ae12e64d8ad85537d8fbdb57e04f3dabef7a2"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/BOM_PCB_Pico_Controller.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 857,
+   "git_blob_sha": "b5612c1d85b67ee001a05c8d0d66d0028248af37",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "64a3be7dc261007c8ef8224c54ce43879ffa4456faf0f6497bc4199eeca71d1d"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/BOM_PCB_Pico_Controller.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7394,
+   "git_blob_sha": "df07fecbab3b0a6616d5b59d5f63c9b54c6309d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fb434e48e82a900f6ade5a86cd7f864165c60c29fb287d7ffdb2d47c278cc768"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/Gerber_PCB_Pico_Controller.zip",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 42827,
+   "git_blob_sha": "921a22b0a75044e84d34d348e7837ae4a2c176c3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "96eefa1318e3a4ddb0dc9920e424a840461bc00b77bddf5cbdf0a29f76c9ffed"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/PickAndPlace_PCB_Pico_Controller.csv",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2365,
+   "git_blob_sha": "f7ec0a485b0b7ca6c43b315e02fb7b97f9ecef38",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b4d183118c0bf601e1ee5f6829dab3b63f42a61564c1e8a60b215e48299d0436"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/PickAndPlace_PCB_Pico_Controller.xlsx",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 8062,
+   "git_blob_sha": "70a5992c1a76ed4ee846e767013081717902e201",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74090e818521aac995954f6e4eff97d87392df910d341e8a3ab819abd666dad8"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/Render_PCB_Pico_Controller.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 200662,
+   "git_blob_sha": "bb8bb3eb4b9922f2b6f0d307e129891493e94a5c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "68859000c44bd0158c47d96ac170a86e0c493b93e7622fbd0e7a43d317c5b419"
+  },
+  {
+   "path": "hardware/pcb/pico-controller/Schematic_PCB_Pico_Controller.pdf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 140538,
+   "git_blob_sha": "ef9915eeba31fb0b52815aef60d14228c57d7c3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "991ab7393bb2f960e6134ce7cfca2db7d66d488c800d283bd3bd191f35c4154c"
+  },
+  {
+   "path": "mcp-server/.env.example",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1184,
+   "git_blob_sha": "de04c0af6dcc5a16d1b0a26343d8afc9b6bc8d4b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "04c6b9b65bf843d09519efe4ea40543e7a7870f8ed41f88586bfe5da822f155c"
+  },
+  {
+   "path": "mcp-server/DEPLOY.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6488,
+   "git_blob_sha": "132a05fd273e97d315570bfcb195d6a130550c0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5096733956f5b12f074d029491fa2039a0d3d82ef8f6e081bf0dfd146ae94d5e"
+  },
+  {
+   "path": "mcp-server/README.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1085,
+   "git_blob_sha": "2aa0b3196510bcf931428109c01267a5a0c4c1f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a226b85b36efe8b27ee2291ed9cff3b1dad0e0d91dd258f52e41526637a0cfe4"
+  },
+  {
+   "path": "mcp-server/mcp_server/__init__.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "mcp-server/mcp_server/__main__.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 481,
+   "git_blob_sha": "d59e684a44079d8a210b9b24c28c56fa119e5565",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1fbf50df500954a08f4c1ffec3eaaac476d78db59c307fad4adfb6a536adb741"
+  },
+  {
+   "path": "mcp-server/mcp_server/admin.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7115,
+   "git_blob_sha": "9add16c0547431a2ac0c7376d2b5bcb1751a1015",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0718de74bcfb12c7be5cc9dbde96770ff04d123519421aaf7ac8537d0a9ca61"
+  },
+  {
+   "path": "mcp-server/mcp_server/auth.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 7567,
+   "git_blob_sha": "0363fd40abfcde6fb0dd754f13eff849d60b8879",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70103fa48b42d1adbcd47cb4ad8a7c4e3cd7f08b73d9a0eb184b2bc8b8022d56"
+  },
+  {
+   "path": "mcp-server/mcp_server/config.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1711,
+   "git_blob_sha": "548e01d108aff6ca246eff3559303a5138bc302e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ff89a000cbc7eb421ba27789f1ccb45ce50f04635141e962dfe13a1c7ad812a"
+  },
+  {
+   "path": "mcp-server/mcp_server/google_oidc.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5303,
+   "git_blob_sha": "f242e41b8d8603cd513c7701586a03c62534815d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "52ef97c3e1102294a2498f45d5dda45fd40e2509ec17ba85f851c8dc25460c9e"
+  },
+  {
+   "path": "mcp-server/mcp_server/login.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6759,
+   "git_blob_sha": "a3cb5d47e5e484557c2f6017c48d37edff24ce50",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b3b56297ec4030369f38d787394bf1a8707df6cfc0f57c9fe1b313af5e49188f"
+  },
+  {
+   "path": "mcp-server/mcp_server/pages.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3302,
+   "git_blob_sha": "908b5d41e79863624e1b08c13157eaf7118e69d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e00f50b7aa5c2c69ca4431dde59ea573affa1096d5288c27a3846de43e7fd6e2"
+  },
+  {
+   "path": "mcp-server/mcp_server/pico_client.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6170,
+   "git_blob_sha": "4ff1367737ad625f43f1285d6d472b159b71ef5b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ec76d277078b3bc30da8c3cc431f2a7d64e4561595f8e8344e201c3cfd3d68c"
+  },
+  {
+   "path": "mcp-server/mcp_server/server.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 18192,
+   "git_blob_sha": "37ed655f50e98639f442a6f23b1da6ee2c929a0a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90d8f8d7fb2433513debe77fd38e6e965845cceb3a0c3c193aa9f52ad90580f7"
+  },
+  {
+   "path": "mcp-server/mcp_server/static/favicon.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 359,
+   "git_blob_sha": "736067ed6830c7e082bbaf19c0ad0624be2fe83d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dd17b5e63f0ee9c0a55436061c38437b36a6e89af223f34ec9956b582839d50"
+  },
+  {
+   "path": "mcp-server/mcp_server/static/wordmark.svg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3529,
+   "git_blob_sha": "6ca2bdd780e4bb0a3f6f3442aac50e91ff7e06e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dcd21ebc0e768b03d6d2da9b749f14c5eec437f50d72ffe3066e3b69aee5537d"
+  },
+  {
+   "path": "mcp-server/mcp_server/storage.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 575,
+   "git_blob_sha": "c9fc6bc0b3dffeeb444deba1f3c6eba854ce2fc3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7b00a87b0716a4a249f367d028998f3fe25c234a7759705873c5eb0634873e9b"
+  },
+  {
+   "path": "mcp-server/mcp_server/users.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2607,
+   "git_blob_sha": "dae4ea339d09131376c206211fbd98477490f6dc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1c6304e248961b5198efd6727a34594e838d2daeec6ba4e38b418d3eb4d31df"
+  },
+  {
+   "path": "mcp-server/pyproject.toml",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 628,
+   "git_blob_sha": "15203319b15c067cc0cc6c1dc6b800e7293f0445",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d47acf0c6df7d62bd0a182f14a2b66920512090666999a1b0e9b247758204aad"
+  },
+  {
+   "path": "mcp-server/systemd/openflaps-mcp.service",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 369,
+   "git_blob_sha": "cb3efccfcc5724227105672503d0ccceeb2d9389",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e367592e2521636f46bbe10b2e3d625432facb8347288bc26bbb7897264dc129"
+  },
+  {
+   "path": "mcp-server/tests/__init__.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 0,
+   "git_blob_sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "mcp-server/tests/helpers.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2589,
+   "git_blob_sha": "872f47deee9d838d0f439a25bf08aaed8969e965",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d0b30a8307f8c1c3ccc6271d6f83e5df0e964d341a1bb921b67d9bbc030caeb"
+  },
+  {
+   "path": "mcp-server/tests/test_admin.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 8990,
+   "git_blob_sha": "fd7033a23b904122c5517e1ab1977d4dfcb98040",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "791f42fc56ba4c0039106b48a4cc48ed503468d66f79206ff371719ac9ceacdf"
+  },
+  {
+   "path": "mcp-server/tests/test_config.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2634,
+   "git_blob_sha": "b8ccfeec103788bf6080aea2f9b88b2e70f02385",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa461443a256d5422c2f27cddea8a7f9dd20ef9a595ad58ae1e32adcb37ace39"
+  },
+  {
+   "path": "mcp-server/tests/test_google_oidc.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6399,
+   "git_blob_sha": "9011db4c489d495c2483d03cb88e4b27d1b19537",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8a73b77fbf021b7e2cd58df08c86fdb553989dd31a0842e05ffeb681a42f08f7"
+  },
+  {
+   "path": "mcp-server/tests/test_login.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 11462,
+   "git_blob_sha": "4dbda1b84c5447ae6c0b2feb4ad7bb4795516d1b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4aa7f0e4e011333a181669d2fafb5557c6832b8b631f2dcdb53dd64e31c5a310"
+  },
+  {
+   "path": "mcp-server/tests/test_oauth_provider.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 8191,
+   "git_blob_sha": "8842fcc9e8f9ed7ac346c4b42cc3a7439bd46b2e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "46340d48811117a14534d127ac1c0c405aba3cd84d4f6873318a9c16252af8d5"
+  },
+  {
+   "path": "mcp-server/tests/test_pages.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3006,
+   "git_blob_sha": "20223283a5de1c6cf4baa635582c0ed5e955c2d6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d686556d1db117e413c0b113ac7e1ec42fd056f7ab4242902eba96cef5dada31"
+  },
+  {
+   "path": "mcp-server/tests/test_pico_client.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5227,
+   "git_blob_sha": "29770a8f817faa8d0c064ca3b27b449ad478cf9e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "38a2a71b0d7be830c1f38d17327f3b422e8aebad22f4756605e59a2ae7c0f4f7"
+  },
+  {
+   "path": "mcp-server/tests/test_reminder_tools.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 4283,
+   "git_blob_sha": "e1dc37201a2e031c74a53cbc39337cd9e6e9e124",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9127bf078d364b6761f61eb96ce708c066481b6eaad29f4456c8d307da31bc54"
+  },
+  {
+   "path": "mcp-server/tests/test_server.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 14015,
+   "git_blob_sha": "eda639b415d80b911906b570d30119d931fc7f71",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3fa3f34b866db590bfe6525dade27579ba1cd0eabf40ac97f124d18191d96fa"
+  },
+  {
+   "path": "mcp-server/tests/test_storage.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 793,
+   "git_blob_sha": "29f88b36a340d232abfe98156b25cde08e1ec037",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1dfb8ff9bcafabe797881ed0c2b1c29e81af81c439df482c5bfe74e0b0384a47"
+  },
+  {
+   "path": "mcp-server/tests/test_tool_roles.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3876,
+   "git_blob_sha": "273259c0077a145b113a29501d6f197762e0202a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ffef277fbd9a011c83205245498dc1f57cb6555fee1b7b9137e4d5b46ed3ff4a"
+  },
+  {
+   "path": "mcp-server/tests/test_tool_roles_http.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 5778,
+   "git_blob_sha": "bb3767fbde5c097547e48904bfbf2f7d94bcbb25",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2faff4187b0f2c346b10e90c97ad39cdc3e73c460249bdab841cfbbe205b10d0"
+  },
+  {
+   "path": "mcp-server/tests/test_users.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3145,
+   "git_blob_sha": "69445fba3fed1cb63ebe16edbe94a38fadca21ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "85c56359c72fec2fa4b8cb7f0d117ac29e25d8a3dc50ee48396abea7e2616384"
+  },
+  {
+   "path": "mechanical/ASSEMBLY-GUIDE.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 23568,
+   "git_blob_sha": "4ff25a4bc5e9e53c620f4e1b8d6518c84e584d47",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c35d6e6b17b851a65ebcc71e966928d20cf5d9969fe72d2912f83e98837121ec"
+  },
+  {
+   "path": "mechanical/PRINT-GUIDE.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3266,
+   "git_blob_sha": "1e447ff1339295f21ca3a638d7d1cf7bbf0ff029",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "125773480faa49f582e5504d9a610ae5a5927ded71d60faa47d3ad70b0004976"
+  },
+  {
+   "path": "mechanical/images/01-printed-parts.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 333863,
+   "git_blob_sha": "f83c370e690276e9d8fe8c245a010df887ede0f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "585b9561ed44580987f454d642c30fa29b8c903a96ddfb807c327e8c5104b6f4"
+  },
+  {
+   "path": "mechanical/images/02-exploded-character.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 275888,
+   "git_blob_sha": "d3b3ce4fa9bdc306641ec09f97483aa838db2347",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "629447bfccc0a56d253f23fdad687a5d4b19c9333cc1d66025c708b30e5e1805"
+  },
+  {
+   "path": "mechanical/images/03-drive-train.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 92425,
+   "git_blob_sha": "f710c932601832f57b00dd5fb8410978da782c33",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ff196965f8d8176dc2649692fe9544c9d766624d24401ca7efde7f0f8b74c2b8"
+  },
+  {
+   "path": "mechanical/images/04-limit-switch.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 112618,
+   "git_blob_sha": "215752490d0a38c649724da5b5bc13e685bd9793",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "35d456c228f0b768e4f33036ab41a6b81642d949b8295cd15a4dd6225b10b25b"
+  },
+  {
+   "path": "mechanical/images/05-wheel.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 173987,
+   "git_blob_sha": "be90d5c14493a04afb077e97280fcbc0b50cd9a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ced9f9ad167f8e60d480e967affa44bdd74f3d27e3528b573a01d1cb0dfb1b46"
+  },
+  {
+   "path": "mechanical/images/05b-flaps-gear.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 359507,
+   "git_blob_sha": "02a086df786b56f527a257e1e395b66886493415",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d9bf30e32a338b1bfd176a84785e8707ee0a4bf15a5dd246d19b90ba13608f71"
+  },
+  {
+   "path": "mechanical/images/06-frame.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 202419,
+   "git_blob_sha": "dad1bc971361e61e37e376d800850fd7a95d0d18",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6cee26e4b69f5bc35d8f11b7998b3335e5089c815844700f2834501f967ff79f"
+  },
+  {
+   "path": "mechanical/images/06b-frame-nuts.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 50300,
+   "git_blob_sha": "52bb37df5608124e644180b0657d6a37ab080843",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "947a928ec17245ec4c3a24445cc80fbd51568934a70875d977dca7138ceee756"
+  },
+  {
+   "path": "mechanical/images/06c-motor.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 274157,
+   "git_blob_sha": "dfc20c48fda5377547188cb90b75ae4e40a2a12f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a4f9bf0b9967fa1428821d747ec459a1d7ef2c1c430c0ea67a6b8dd64cb4301"
+  },
+  {
+   "path": "mechanical/images/07-pcb.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 164831,
+   "git_blob_sha": "d6801f4153e46109f5a6ced52660a4ce1462d047",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "97d0b873111de06624401f5417aaca158d6fb2230b8baf232a9cf6150dab3764"
+  },
+  {
+   "path": "mechanical/images/08-cable.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 277228,
+   "git_blob_sha": "870f320c619f3a1ed1aef6e9628246c5bfe6e393",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "511a95e280471cfe17a0b16042c5852d5c53ee878dbaf49611753ac9519ffe3b"
+  },
+  {
+   "path": "mechanical/images/09-lid-connectors.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 197190,
+   "git_blob_sha": "1c55d9910567798a6c2d3c59207db071c37d5ee5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0655ff6f2e7750d708849c8a4b7f72976d1e52430ba15b4f59bab3eb3dcdd762"
+  },
+  {
+   "path": "mechanical/images/09a-corner-nuts.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 58475,
+   "git_blob_sha": "23fa6dd2769f0d63dc127bb89904e63b201a94dc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d6020a69eaac240371255d2be5ed7c33805d4a094ddd21e313fa3175c1b4fd3"
+  },
+  {
+   "path": "mechanical/images/10a-character-front.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 57766,
+   "git_blob_sha": "64360bc890b7d48c05363b6b8becc459efa0b6d2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24b480dfa104f8017f9c7138feaca14636a868df66f1fb066d0b3d3765440732"
+  },
+  {
+   "path": "mechanical/images/10b-character-back.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 60912,
+   "git_blob_sha": "f950727d06556c175617798c445c474d491808c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb8e7b9d241425aa2da3ba941ca608ea77566fece71ef72e2a1ffe26df6b1c55"
+  },
+  {
+   "path": "mechanical/images/11-chain-wheel.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 198790,
+   "git_blob_sha": "b60ae2a0e774bdddfb37c764f3a6f4fd20dff65e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dd77d3fdbfbaf42e781539b44ad8cd3eacc08aef8b754446be4db8558f1e470"
+  },
+  {
+   "path": "mechanical/images/12-chain-join.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 126626,
+   "git_blob_sha": "9862a6b994be14d4803502479c715496a724e4ac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a80d603bc8b5388ad7677bb4db3d21894f19e716e94bd0776964e0304c96ad93"
+  },
+  {
+   "path": "mechanical/images/13-chain-clips.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 159901,
+   "git_blob_sha": "b5f2d8bc202ad29553f31752a4ad24bc92fece77",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58aefb04c45f695ff941c807291e69d3d318e3180ece0912a59f848f5d138354"
+  },
+  {
+   "path": "mechanical/images/14-chain-backboard.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 109885,
+   "git_blob_sha": "3ba9ff0698fbba1d1692d4663648691f1fad37df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ceeaf29a816b0d079a59bd7f7ec0520a4bb300385f803be743042cacf2c99f0b"
+  },
+  {
+   "path": "mechanical/images/15a-chain-front.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 75467,
+   "git_blob_sha": "02c3d6c3d4545b898291eec95198c6cdf8411e32",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0e05aa75069a27e28d2d3619d3e07960e10e71d2e26eb999795c95a35fb542db"
+  },
+  {
+   "path": "mechanical/images/15b-chain-back.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 80533,
+   "git_blob_sha": "fadbd9a1f5618c1da724b8b571369c0868273190",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2d5bc038093985599461f1c679d6d4734eeabadeb8801aa8e5ae6d0b6a26b391"
+  },
+  {
+   "path": "mechanical/images/16-pico-wheel.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 195579,
+   "git_blob_sha": "5b860dede60061e6fde0261269a6f87449cfd557",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cae3c50384d615c387e90494a5c58df48391766a3ecf265bac1d6ee7d99ff5d7"
+  },
+  {
+   "path": "mechanical/images/17-pico-case.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 181844,
+   "git_blob_sha": "d1b4df5315be05db941aa213145d482492766806",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "56e1f2867ae246489f36e68370e0c966254a0312349244ade76756101aac6878"
+  },
+  {
+   "path": "mechanical/images/18a-display-front.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 66027,
+   "git_blob_sha": "575f562022632a93200f4ac15a0a279e43c81023",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe248c7c5ceefc0cbdb5b1e5768815a95336d1d33d5a0e2ac0b22c55775e1800"
+  },
+  {
+   "path": "mechanical/images/18b-display-back.png",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 62086,
+   "git_blob_sha": "fef605e748c840a92a84908bf1b21b96eda9a16a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b955062b37b25dd8e125da0e299a8f54e91b2b627f86748cd09cbc4007ed9354"
+  },
+  {
+   "path": "mechanical/images/catalog/01-endcap.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 365778,
+   "git_blob_sha": "671afd84386f11a37b06d68ba96ae6c0c0855cf9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3036b470b34c404c9b6b0d6d2ae88e2c1a62070a53402216b10b4415a742a895"
+  },
+  {
+   "path": "mechanical/images/catalog/02-front.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 252768,
+   "git_blob_sha": "556ac87e40807dce63df33b7bd562f0c23111b36",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "705aee22a449ce9ce714d9064e8a88bfa01edb8046dd06e21808048b52dbee42"
+  },
+  {
+   "path": "mechanical/images/catalog/03-three-quarter.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 393910,
+   "git_blob_sha": "548b9d9ea621db208525e216d5c9d2cb51cec5c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3fb5c83bc1a9c6a2f210006329c5db936a84a82c3cf6006d2df31ccd6968d6ee"
+  },
+  {
+   "path": "mechanical/images/catalog/04-desk.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 329687,
+   "git_blob_sha": "27e10be1b23e7bc3e4e44a2771298a08b0c86037",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9561b66923b70ed366a4cb35080a2ca32acbf19b5e1071dd328b3ec63e30ae16"
+  },
+  {
+   "path": "mechanical/images/catalog/05-flaps-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 563818,
+   "git_blob_sha": "97f4eeaf9d9e8bee7bf5699f7b64f0ea9def50cd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58ab1331c58ccfedbcdb7518ca6deb8dec53d2833f117b35a91f6ecaea33e25e"
+  },
+  {
+   "path": "mechanical/images/catalog/06-back-wiring.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 321547,
+   "git_blob_sha": "ee4f37af03154741d0f00c2e024f043a2398c4cc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3a704d20cac300bc559fad7d0a8d1dcaebb2b812bf8b8cc8163b5c8721706d2"
+  },
+  {
+   "path": "mechanical/images/catalog/07-web-ui.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 143209,
+   "git_blob_sha": "144776dd0a529d92e985786975446cd0d3fe7509",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "526ca78eba709e01b48f299ce669c00d28a3d343fe39d0c3debf9aa8c9fd161b"
+  },
+  {
+   "path": "mechanical/images/catalog/08-layout-fields.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 112384,
+   "git_blob_sha": "d1551b2901ef810df58b6950de2a7a52583e315c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3bc0539de90b068dc19ced2f38fea1bba3ed2c7011ad099d55a69e9ddcd761d7"
+  },
+  {
+   "path": "mechanical/images/catalog/09-reminders.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 144826,
+   "git_blob_sha": "4927d77b1eeefb056608e012b132303c9ac9e792",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4962c1106016d2579c37f31dced133991a45bd4a5fb716689f6842cce0c5b45c"
+  },
+  {
+   "path": "mechanical/images/photos/01a-limit-switch-before.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 45761,
+   "git_blob_sha": "aa1d5e4caa4e7cf1da3b66c24a2e7b0ed8a0abaa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3521c16baed2b8d67b720021278ca69ccc055d03ca655dc56626e227a485d19"
+  },
+  {
+   "path": "mechanical/images/photos/01b-limit-switch-wired.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 41840,
+   "git_blob_sha": "539e8f72a9bb292e54d1fa56df9b89f3a92ef9a8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8b2b819e8036c1fa32928bf6f8d6b8a11a96648915d2748c261f359ae04ab22a"
+  },
+  {
+   "path": "mechanical/images/photos/02a-switch-holder-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 63893,
+   "git_blob_sha": "dd57c43a3b6e525de5872e7a1046b53b38b98806",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f210951c1d620d70ad03704d5aa07caad3e0150c22014d05b009e81c88f09544"
+  },
+  {
+   "path": "mechanical/images/photos/02b-switch-screwed-to-holder.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 54589,
+   "git_blob_sha": "af9fe2013f5959fed7c60818943f73edc64918fa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "266ae696939fb25b158e45b3c44717fb581983c87d06a5350eeb73a5b4e958ce"
+  },
+  {
+   "path": "mechanical/images/photos/02c-wire-routed-through-holder.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 53919,
+   "git_blob_sha": "0e1019da0a760bc1afd56d04a3704077976d3793",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "26b5105a03d54faa3a8ac37aeb3400aed9b7ac3385bea045fa7e56fbcb2d8602"
+  },
+  {
+   "path": "mechanical/images/photos/03a-wheel-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 116330,
+   "git_blob_sha": "617dacecdcd43a4b4fb5242f921ef0d428154ab8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "adfc8689be462f2718849d26208679f65a521023c5970e29a9d443bfa38af24d"
+  },
+  {
+   "path": "mechanical/images/photos/03b-switch-holder-in-left-wheel.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 74162,
+   "git_blob_sha": "b5b7a27f25df410ad5734fe1bc715a76e6491f7f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9666c4ccd3bfa86e21417367ab2939b5231ee26f195d726dcbc25b26488423f"
+  },
+  {
+   "path": "mechanical/images/photos/03c-left-wheel-back-with-holder.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 101125,
+   "git_blob_sha": "9b3a230a0b30101e1dea10d901c410a80f6cb0d2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d3557f6bedefa46ccd70ff900c06c838647769175eb8b9a40694af1262026773"
+  },
+  {
+   "path": "mechanical/images/photos/03d-wheels-joined-side-view.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 59112,
+   "git_blob_sha": "09e310d9830d8cfca963cd9d8f732540b5a963a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74d600d08eeea5e5709b0e9e35d46896e5a45f702e61cacd07c0d8efcf1e097b"
+  },
+  {
+   "path": "mechanical/images/photos/03e-wheels-joined-back-screwed.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 82453,
+   "git_blob_sha": "3166406ecd9fa23180c9aa11402f2073b10b7fa3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b89afb21730888275a53d39c9e3aadb2f9ac5640e6eebb5f14394cc03d6cc0b4"
+  },
+  {
+   "path": "mechanical/images/photos/04a-flap-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 113697,
+   "git_blob_sha": "e52216c5f399569f7af79ec27941a111abca634f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "72066edff46c59c590bce9f224f5d4336a13b0a3990b1b93575234a2a1d71081"
+  },
+  {
+   "path": "mechanical/images/photos/04b-first-flap-at-peg.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 114239,
+   "git_blob_sha": "e3ef50aa3caea0ed1583383c70fd67f8dd52c95c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c7c13d2e011846010ef71bd9e910d1f31b4c74f552697900791c4413c3de1ad"
+  },
+  {
+   "path": "mechanical/images/photos/04c-alignment-peg-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 123061,
+   "git_blob_sha": "adbff49cbaee624275a5c6e717e08d2bc0620ba5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90de627fc6d212cce5092bb5ee8cd03a4ee41cbabfee9a366feb378e85fc427f"
+  },
+  {
+   "path": "mechanical/images/photos/04d-flaps-partially-loaded-side.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 180174,
+   "git_blob_sha": "2de7634cedd9a00c40648935332b5c1f83c43d5a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c976ed083c00f000e05c4f1ff1acbae16d09e6114421046cddcdc2fa6d4d48bc"
+  },
+  {
+   "path": "mechanical/images/photos/04e-flaps-fully-loaded-back.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 93904,
+   "git_blob_sha": "6857bf147cbd7a92f57a29a6d85ca461b316ec4c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "60f19a040c6807be8667336bc73e9771269cb2a4b17da19f929c1c52417b0f22"
+  },
+  {
+   "path": "mechanical/images/photos/04f-flaps-fully-loaded-top.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 133791,
+   "git_blob_sha": "05435a772f8db5bfdb33bcdba7c98490a5e86794",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2627c7ef0ef04269be62665ca0e0bf3c65c2a2d10a927caf3c0857d19a53e8d6"
+  },
+  {
+   "path": "mechanical/images/photos/05a-frame-and-wheel-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 136026,
+   "git_blob_sha": "56ae6fa95f7b4c0cdbbb70304303192e1c056a70",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b4a6bf1185c99e552709cc79c3ea43da8ae3d6d6e7061b7a65657d70f276139"
+  },
+  {
+   "path": "mechanical/images/photos/05b-wire-through-axle-hole.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 137185,
+   "git_blob_sha": "1bcbd013b633b762808aa00519d25f4c8508e3f4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c30c8e623ed44eaeab917a803ebfd98136da9d14e3de3532b23e7e76dc23c74e"
+  },
+  {
+   "path": "mechanical/images/photos/05c-wheel-mounted-in-frame.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 143340,
+   "git_blob_sha": "4e4462bdc7e0cd47ce5b0f34d136950a2d43e23b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "33c0776b229857c3093c700468555bf6a883a9d671f306708a3491d965ca0c35"
+  },
+  {
+   "path": "mechanical/images/photos/05d-frame-back-wire-exit.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 230637,
+   "git_blob_sha": "0b6fb75f5503cd328ce7dec09e8aff25c2f7124d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "34eb30cb986cdfefe05f1ed163861f8a13c9fbf24a7e71bccb432cdd17a96200"
+  },
+  {
+   "path": "mechanical/images/photos/05e-wheel-in-frame-wire-routed-back.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 134920,
+   "git_blob_sha": "6e7c35c208076775ec749ee46e43a7d1df128da8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef3076808014197f4a503f038c84505020dc1b62aadd6bf8498efdbff93d9636"
+  },
+  {
+   "path": "mechanical/images/photos/06a-motor-and-screws-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 150635,
+   "git_blob_sha": "1051399f915603acf635f4a75f75ed3e2ac91bc8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1f80e3a842edf4b1642ca77900acb156b93a09be40f683c6ca6cdb4d3fa059b"
+  },
+  {
+   "path": "mechanical/images/photos/06b-motor-mounted-in-frame.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 147991,
+   "git_blob_sha": "df43c37fec1e277e5932873b06b1862c2fcdbeee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a0af1bc6c1acffaeec4923d8ff423263f540c1efd6883fd61e409b6bd904531e"
+  },
+  {
+   "path": "mechanical/images/photos/07a-gear-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 162849,
+   "git_blob_sha": "eb298aa1edf3fb7a574d3bb1beba3170d6464185",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3080134c84fe138418172654f89ae3cacdd63523b92307590dc886feb3549e49"
+  },
+  {
+   "path": "mechanical/images/photos/07b-spacer-on-stepper-shaft-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 173380,
+   "git_blob_sha": "f647aff1e4a45aa768e64c6d9325645a1fd06f7a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "89a0a2542cc445ed760a87fcb7b8f6056da234915a1299ceab748cd1c4c16824"
+  },
+  {
+   "path": "mechanical/images/photos/07c-big-gear-on-wheel.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 205702,
+   "git_blob_sha": "6f5936b15afbc2d9564aa08de236f8a679e02f46",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6c068e5c637cf80c741363ba23cf60c7d6026f18032503a9d5235218ff275609"
+  },
+  {
+   "path": "mechanical/images/photos/07d-gears-meshed-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 221229,
+   "git_blob_sha": "021b2063515f3e943ede31102c656e8e2426d306",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ec930959cb57956bfe7ba29772e288db8418b5bac55722dde02ffd0c70110e11"
+  },
+  {
+   "path": "mechanical/images/photos/08a-pcb-header-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 122499,
+   "git_blob_sha": "a377a078aca587b19dfe0ab0fc7b15dd28e39888",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c5b51eaf28a8829921f62c08e1f966d5959e77241168a50f4a48ad45c4f7233"
+  },
+  {
+   "path": "mechanical/images/photos/08b-pcb-header-parts-angle2.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 134398,
+   "git_blob_sha": "4464c03f9d05a46c5e8467638113be422a0ce4bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3e24aac6e760cb7b7d5c21d054f66bef23fe46d6c3b156c7f54fd21303bc9348"
+  },
+  {
+   "path": "mechanical/images/photos/08c-crimped-switch-connector-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 26135,
+   "git_blob_sha": "207188fa770d6da47511daa6fef5536b5321a152",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "92c059223471a0f2fdbc552bb7935e726a9fd63ebfdc1ce6e46d46c6a292be72"
+  },
+  {
+   "path": "mechanical/images/photos/08d-pcb-connected-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 99687,
+   "git_blob_sha": "7ee168334491ab877fa6bdad601234d5373abdd1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5328b0d377a4ae497c763fc40585fc1b5ca7156bccd86f2dbc0fcb1f0f801c61"
+  },
+  {
+   "path": "mechanical/images/photos/08e-pcb-installed-in-case.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 144861,
+   "git_blob_sha": "de3d73c4da2bcefb290be01b4a7dc66ad8b8bb0c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "91ed588052ed808c72d474969d273b057b58816769a3cb9df646c0d873ec5a3a"
+  },
+  {
+   "path": "mechanical/images/photos/09a-lid-and-fastener-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 146287,
+   "git_blob_sha": "90a7017bd854f532636febbc6a42836f1fba246b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5ca861893220182a501e3e0982e5bcc08bf4e0c24e39ab40137be68943f720bb"
+  },
+  {
+   "path": "mechanical/images/photos/09b-lid-back-with-screws.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 213494,
+   "git_blob_sha": "d71b6e5b1dec6e08b50c312d92719b17ed0b94d4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d45733b13ac36608e2824939a13724f1ad3182d47774932d2c85cae5151c0a55"
+  },
+  {
+   "path": "mechanical/images/photos/09c-peg-on-screw-closeup.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 169679,
+   "git_blob_sha": "97719e1afcf8037d6427d8b234e10debace6d1cc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "93782fb36f59bd51864d847925cdfd94763de794227bdeed7052ba9a38466045"
+  },
+  {
+   "path": "mechanical/images/photos/09d-closed-case-angled-with-pegs.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 226802,
+   "git_blob_sha": "2f0a7149855cfa776504cd296613f6750c24110b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cfc7cc6626ac7952148c2688a7fe595423ca9d3310862a1593ebde3ad3d5935d"
+  },
+  {
+   "path": "mechanical/images/photos/09e-closed-case-front-question-mark.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 116860,
+   "git_blob_sha": "ebcfe1e8237491cd23e3c0e79a7fcdf5cce86711",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50620a1e8bf58ac795c020043b85ba25eb6091336cd7f610b2ad4f7316df9986"
+  },
+  {
+   "path": "mechanical/images/photos/09f-closed-case-back-wire-exit.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 234690,
+   "git_blob_sha": "6cdced51d3db7dba59856b66ded026ec027efd67",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "26f7b11606baf7426e9b66da9faff3d86a04b67169c5e977a2d4ed7808efa579"
+  },
+  {
+   "path": "mechanical/images/photos/10a-chain-one-character.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 118993,
+   "git_blob_sha": "be0a9ced82e254f7dcee3b18ad0118f5ba8bf572",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4388527a15c3c5ad07c797701373d8672cbf431126029649c2c230d96ec407ef"
+  },
+  {
+   "path": "mechanical/images/photos/10b-chain-two-joined.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 139222,
+   "git_blob_sha": "14064188a6e0bab5f1d0cf3832c4bac82072f158",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f16f8aeed615f1a625766bd019179513ee0ae52460ca6c3a9f70b77a7fc7eae0"
+  },
+  {
+   "path": "mechanical/images/photos/10c-chain-three-joined.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 144702,
+   "git_blob_sha": "85eef741fa0ca24311d539ef58eb4cced80fa72a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a6bd453b22d3b695a998658c34df47f438fa1b0ccb7db98bab3d6ac103f8cef8"
+  },
+  {
+   "path": "mechanical/images/photos/10d-chain-four-joined.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 126486,
+   "git_blob_sha": "8e249f0cffce29a9eb612893f644a101a8fa3dc4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "932fb147fe18ac7b20f9d1f4b7618ce897fd028bd488010fba846b2ac9fc1ae5"
+  },
+  {
+   "path": "mechanical/images/photos/10e-chain-backboard.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 135049,
+   "git_blob_sha": "2331cb5bee6c84aea8aea1243d58472fce90a49d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cca20570d0e1101592fc48affdc8e11237632507fd756748d030c6ba8e7c9daf"
+  },
+  {
+   "path": "mechanical/images/photos/11a-pico-case-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 212457,
+   "git_blob_sha": "ed8dd819aa5d6a45ecd0df264db90d58520121b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a6046243bbca2ca74e7882f2ed707dcb3863d7bb6d3ca69263ed37ca5afcd7ba"
+  },
+  {
+   "path": "mechanical/images/photos/11b-pico-pcb-in-case.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 198709,
+   "git_blob_sha": "e6242d60c921454c89c14729481853c68d59e726",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5ed7ce72d83a2bcf6db7e492767c1b4a2c43551fe7bcc739c7105e0810ca39dd"
+  },
+  {
+   "path": "mechanical/images/photos/11c-case-and-first-character.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 249634,
+   "git_blob_sha": "e71441431ad0cad54d4c0d9c69b357df935245e1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "820772f160c7e16523ee0d8509e3e973f1f4bfc830e1b5d31fd11fc47fc8f25e"
+  },
+  {
+   "path": "mechanical/images/photos/11d-pico-pcb-in-case-top.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 125944,
+   "git_blob_sha": "54c20652dc86dfad334a8e98c99a1062e12be657",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9512406fc675e4eda9ba100413f18451e00ac8dfc700e1f02808020f04de48c"
+  },
+  {
+   "path": "mechanical/images/photos/11e-case-on-first-character.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 115806,
+   "git_blob_sha": "a08ef4b55620d4da835e698daa4fdc7e0c5142c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac4947f02457ef461e81a81c62e561e406fc2a6dff1921fb9b630ea8de850107"
+  },
+  {
+   "path": "mechanical/images/photos/11f-case-on-block-of-four.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 148306,
+   "git_blob_sha": "47e5adb3f142977b6bab9923130784df0b49b755",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "416a70e39be4753c2804a009e450066db09d1e9169607a2a04258b5feac8a8e0"
+  },
+  {
+   "path": "mechanical/images/photos/11g-cables-to-backboard.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 127474,
+   "git_blob_sha": "97aa36eac5289e6481c9e5ccf76f5793428db49f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11c9d140ed265b5a920fca2cbfb41a18f940ebddb3eea91a882de5603b54a2a3"
+  },
+  {
+   "path": "mechanical/images/photos/11h-lid-parts.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 167801,
+   "git_blob_sha": "60dc9f628779fd7c60ed80caceda49f8657ba5ba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2a216de4eb35613338e4ba523fe686125eca001dd1f4bcc978409cfd1520328a"
+  },
+  {
+   "path": "mechanical/images/photos/11i-lid-closed.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 180200,
+   "git_blob_sha": "be0ccdf84ed2905ec7f7b5652f4e38c84a939b0d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "49416fc0fdc23312a671c0d8f18c3e2837dc76f31e0eace019843e81d04ceda4"
+  },
+  {
+   "path": "mechanical/images/photos/11j-finished-angled.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 153690,
+   "git_blob_sha": "3a39acea0d6d2b94c14fa5538afea6b24e007668",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a58e5230b6b9ae5d6bd1eeb81a943a72486ac4166e4aeb7c76c0dfcaea057b4f"
+  },
+  {
+   "path": "mechanical/images/photos/11k-finished-front.jpg",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 177294,
+   "git_blob_sha": "5f16240c2a3131c42fb1653e68c2340ac42d913a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f7045d11cbf649b6f98f815d573512af9779f4208064820507231a98c3a954c5"
+  },
+  {
+   "path": "mechanical/stl/Gear 50x30 - Stepper 30.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 240884,
+   "git_blob_sha": "67a0bb3cf7423ee7040df2e535921c4fe6465930",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dfa4e5ff9eba6db977514403d3d7aa0391b491a8193df5fe2661e83f60d76c08"
+  },
+  {
+   "path": "mechanical/stl/Gear 50x30 - Wheel 50.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 408884,
+   "git_blob_sha": "b3fe10ddace3eee70301d383b46f4cee31370012",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "76ec2a1d10a46f8098fb5e71eb1ca56d9390de7bbf8d41a4158167c1aec2e7d9"
+  },
+  {
+   "path": "mechanical/stl/LICENSE.md",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 818,
+   "git_blob_sha": "02d357b145153db0c31916092f3397f13707f22a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3866ed896ce255a2b9467db9116bd19ad4bd54af0b5f25e577cea586ec1cafa"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Character Attachment Clip.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 2284,
+   "git_blob_sha": "92748ce6e820328c805912c1c2b5323c8aa49bc4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "93fee9c741ec784639d715fb7947cfc98c909229fdd06d2fc4d3e94c01e70081"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Flap.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 3084,
+   "git_blob_sha": "0107c2e9c08e2a1d9fe475476f764daf7e34a1b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0cda500d7275f88004d010767d31b50f5daf58fe0f4a9e7ec4788800a7bd14ec"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Frame.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 958784,
+   "git_blob_sha": "e1991bd08475091a82965ea989ec529892fc34d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31db6f9a1a60c7735559641c00132979114b2b100ee8f402a117b18bd6cb3403"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Front Connector Peg.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 30084,
+   "git_blob_sha": "535256e373c90bc5fb4392a4418ca34ceef56e0f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fba3fb5b6ad3ab3b9ff97319d612c599ba3c6804f1b675db2c16af5749db6eb8"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Left Wheel.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1578684,
+   "git_blob_sha": "88a05c89d3c2ac18b6d1eaa8fe7761f809b44b2d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "beb5176464a71eb53c4bcee51450090a5bf79faf5fdc129f41e4434157b8f84f"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Lid.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 309684,
+   "git_blob_sha": "603501f585462276189fd7dafee9851d0087b2fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a5154d64d26c5f8f4ceec714a45a8e44da4546533b751faf3c5e2b216ad685a4"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Limit Switch Support.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 243384,
+   "git_blob_sha": "d3d9e2e258153b0f977a3eeaaf9d37b89ac736b6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "22e3a0161f0c1fdb71a8ab651c4346324fd962b530b0222a324ab1c62b3b53b6"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Pico Case Lid.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 561484,
+   "git_blob_sha": "9e7a75e2d89bac8fe01fdd923164538a009c2d22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d54bf8f98bc0e06cfa821da8e43c7bb3ae45f62cab1857d597afabfef491b65"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Pico Case.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 785284,
+   "git_blob_sha": "b297c313ae1a7e6f1176551495dc78ec302ba0bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "807255edb1ddc497167aad7cd507517083668939d93f4b800c277425dfe9d51e"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Right Wheel.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1579984,
+   "git_blob_sha": "7d457a761f134beac8ebe82a8c40e5624e545c48",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4bb70e0efdaded8b0ff0a4e5d9aa7d22f19a85de104c26dbc6d44e8bbdbd0055"
+  },
+  {
+   "path": "mechanical/stl/Split Flap Character - Stepper Motor Gear Spacer.stl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 57684,
+   "git_blob_sha": "24fb5881785327732397f9d02669a7159d152ddf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1a5af36b6a8337e47a774f5bd32c9052e701da5168747008d361497a81b99d4b"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_10_8_9.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 336400,
+   "git_blob_sha": "b3f37f2c3182634d7e0f549663de9b9754dd5204",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "16d9087e8e3775eac853667d7da5184866a9f16fcedf34db20118b7714b8322c"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_11_7_8.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 306835,
+   "git_blob_sha": "7a58a60600a11c03e7cf7288d765f05206613e40",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c01a113434ad1b78e3311ff609127e2790afaa642662e92e83627853ea3f9fc9"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_12_6_7.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 245193,
+   "git_blob_sha": "dbc5f4392354d6e2052316b194d62c2dd01b28d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6cf0648f99208333e42c5f3426169df136edf7485a3297a65115bcecc317346c"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_13_5_6.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 327921,
+   "git_blob_sha": "3ca778e13e36280c0618c16b4a4e3c6d313b10e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "628f997dfbffdbddc508bded737b9304a29f23076434cd262a123088eee1e1b4"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_14_4_5.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 265143,
+   "git_blob_sha": "1d639544dcf7d21859269106798c1a8263eb297d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d18aa8f6a7e6c963fab14a6be93124e3fddfc7cab91e57a10c0dd581c56d552"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_15_3_4.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 291708,
+   "git_blob_sha": "b9bca5244982a9b73e810390b38a9a4e11e74209",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "981303b7dd6e56be850447f0174097f504de8b03c0deb4728d4f42fc00ec1c29"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_16_2_3.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 279742,
+   "git_blob_sha": "a3fe08635929f0e7a8f988a8831d4edd2cdcaf3d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ae5bf188cc92b4f8fcba4492423af4e06cc0e31ed785f3c6293f3f5a1ea87f3d"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_17_1_2.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 265171,
+   "git_blob_sha": "da50ecc48d68d820da580948f7562498fe1fd23f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b3d744a64147a22e2b3e0022c641a116742329e06562cf7ace688d8b8d436152"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_18_0_1.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 230116,
+   "git_blob_sha": "e95d8fcb01b9958760b788bf7e00c4940e41ad86",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c742e2c3c2bc0b1c5c9ad501f1614c3601267fcedebd15e80e51048c0357778e"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_19_Z_0.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 307217,
+   "git_blob_sha": "e84ba606f19e93f3d89654398850b533c1269a3e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "efb1cd7d3e7e6c825bbca407b5cb1bb761858c07ee02fc7b66be145851e621ef"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_1_\u00b0_.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 103749,
+   "git_blob_sha": "5378c72da3a90eb1cd37630c5705c677d3595f10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "744de3949f4c394b5bd0edea625ad9385940e29d476c1ba46963fdc8b6bc2890"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_20_Y_Z.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 339486,
+   "git_blob_sha": "83281dade1bfcbd78b979635ec867b52a6255374",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "844908e35dbc4649ee85f9fa03fe3f9174bd7cd799114300d05b9d9f375d3bc4"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_21_X_Y.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 250595,
+   "git_blob_sha": "2930cd921722979d3d1e5c8f9976f33e9c4eba0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0a28b432bccc3b6a2ae4af9118c45450ab2c554e66695a399d08f96e2fa3ad52"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_22_W_X.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 462898,
+   "git_blob_sha": "a9358185eea53a7bb276b4c0f243fc2c34af4a9b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "632c56fd2826d2b86740323d1501a7f978c05011a47e1267e6785342802a080b"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_23_V_W.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 416037,
+   "git_blob_sha": "fc812f0273cd5201f451ef6db9b01f7af15d3481",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9844a304b07a0877b38531e04d5f76248db24677e447b8739a9c3094c10696d6"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_24_U_V.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 292052,
+   "git_blob_sha": "a7523ebd81be24513437c59f699f0a8c1588d301",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c40fd92431c9fecb3f71cac73a6dfc7d7bae642dcd0f1817ebd1b2ff2c4a08a5"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_25_T_U.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 327093,
+   "git_blob_sha": "f5c796e3cd7872171239c00031ae03f10813e4f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "216e0d4fa3eefb4305ef053a6d8c1e8af20429254f5302eac25a09ea2bc76296"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_26_S_T.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 267966,
+   "git_blob_sha": "393f95e4b71ee20bc7ce20ec72eedf14ada609dc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a92b24a3e2df4ca23208cdfb47bae7f7749a055f17b3b72cd38fe791fbf769c5"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_27_R_S.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 407703,
+   "git_blob_sha": "6101e8e3d8f440591f8fd671e7864cce4edfd3f1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b56ef2db6507b42be2feeb0fbff3abdf376800e17f523af7d6d080936b9e0fda"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_28_Q_R.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 396157,
+   "git_blob_sha": "b4f0ae09a74fc9c1f0f2256124f2307de3f8f642",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ff13dd3ebc1e455a0b00f386a9d165ae91cd974caa5ac077c27e49755550c9ec"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_29_P_Q.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 431925,
+   "git_blob_sha": "720d7ca183ff4eb3c7241327e15be4283b4cf679",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9849ceabd4dd96176c0cecda383cf8b2e51fce4d52242dc9f47de2823bbc1ed5"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_2__\u00b0.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 64662,
+   "git_blob_sha": "5a10c10d2340f247d81de341a1dc0e234478c92f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1bfed63e3641da4b27106e4e7644323066605f32868067c1cea7f118387af5c0"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_30_O_P.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 316393,
+   "git_blob_sha": "07bda98e66459f62c92034596a24b9c458b6da06",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ac8ef0820e4af3e7dbc87d1b65bd5d6fb71fad5aa891cb95dfa7f447d2048583"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_31_N_O.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 401370,
+   "git_blob_sha": "c79c3fb147bfc1db88f578a8f2e14b6e68385223",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f6fd4a7b317d666a35a4cc3ace4e81114a6c41d6505c9d391c05d3f9e6b5561b"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_32_M_N.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 463513,
+   "git_blob_sha": "3f3834f153fd4ad6ab209dc000d5c9004cca1516",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "239c13ddec338dc2782d7abbcb0a6cbd6cef95648996edfea372b3d337760128"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_33_L_M.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 334411,
+   "git_blob_sha": "c4b384615e18df966536d9f862a3f259c7c04427",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42d42db063767ed64b9b10603bd8a9e2c815274da7c53b80044b99c3942a5b8d"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_34_K_L.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 327758,
+   "git_blob_sha": "57d2cfd1a0c2e27d0d637bf7029dac0df1fc7a2b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6bf2bb509f7be20c41490f14f5407b1b26f33ab3386c41be858d8fa3af3e7ed5"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_35_J_K.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 270432,
+   "git_blob_sha": "394fc52a071fd14b6f97180381e30ef89e9592df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4624f9c69f76c67624f132e0c12c445a2f82bd362111dbaf09e27b2541571cfc"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_36_I_J.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 218808,
+   "git_blob_sha": "881ee6eaa38ff71279c4fc2d6b1540d4a49121a3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fac08ef25c75374c84fd5b14eeb2d1c66c21285e44f56fdcd0f13675d5c58c5e"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_37_H_I.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 263435,
+   "git_blob_sha": "6f4089328571937692746d9a24d0562862b8f28d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d84b9f05584cca1aac13e22e99aef21b03f0a6a3f2c3bf1211437b7b247c9410"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_38_G_H.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 363370,
+   "git_blob_sha": "f1c2934e3e2bea0b21014410bbc7719142a8e43f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9166c1c0def80e52f3c3c67040a2645853e358d10cebbf950e9b8b22dd04262f"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_39_F_G.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 389592,
+   "git_blob_sha": "0136b82c79353a662c99da1578fdc6c9ce7ae3a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "50e1f5afe287eb358e4c2b93f1eb5d90e8e289368d355d8602be4a073ebde0f6"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_3__.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 208347,
+   "git_blob_sha": "7c6db72a8ae6aae236a2c8f1fbe7da201832fb4c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4b285f604a77f93ab7f4464aba0fdfc665430e52de710274b63a58327af312a8"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_40_E_F.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 285736,
+   "git_blob_sha": "cd852543290b995f901f5091697a57e6b88f68a5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e02d473763ed4675d8868c533dc549c6450064defcfbe1fd5b6035c2f18836b5"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_41_D_E.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 355305,
+   "git_blob_sha": "99d3a9a1ba4059c2d678c236fe272c4c820b545b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f55cd3749b8762c2e1759292cf7662b1f82c618f749053366f711cc682b70648"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_42_C_D.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 341985,
+   "git_blob_sha": "e5ad9a2d3bfbfc512f7b2525f466848883c5b27d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb19c42a6aa8c90a47832f0f6227ebf908a5031347f8c56394b28c684609bfa1"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_43_B_C.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 371597,
+   "git_blob_sha": "9762b17fcdb7bdb9bcd1be5280506a5967e908be",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70d929b7b61f1a821f169419682358fee4a7f13ffa3875d6d0d60186bf75a16e"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_44_A_B.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 358397,
+   "git_blob_sha": "45c6941f29680d879a1c11b45605f4cc7a9b8106",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71487c088d581b32ca7a52081effa894782559dc2117daeba0f7d912614e8d73"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_45__A.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 203370,
+   "git_blob_sha": "56b5a254dc593f845bea7f27bc1c7f77f513a261",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3dea81787a6934051dfcb10c98bf5e8896b1a376d2c066bc8ae4dad7984d0dad"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_4_!_.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 151287,
+   "git_blob_sha": "818c51e4db3b7c9661bb4d07300dfcc4e0a0945b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "264753561c6748b314b65f121ddf1d62a49c2615097ce6fc7d7a73fba84d5f4e"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_5_-_!.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 119376,
+   "git_blob_sha": "260bc20c8a7f9a6ac023d4924182d5c91c6e0079",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8c76dbefef65d9ee6cd2c16cad8d2049cf04c9ad9c9b865d88f183d5885cabf3"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_6__-.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 33366,
+   "git_blob_sha": "7b423196cbd94a67d3c1622befddadde43875f67",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e605f78f150368837865cf36428bd7f6b243ec13d528c63643fd055164a58b79"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_7_,_.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 33370,
+   "git_blob_sha": "568c0a56103084018ce3de70d516b89455b85ecc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d8482a407f6ec043715592662d13d9a36a039cb5419cdab2b528f8829ec487a1"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_8_._,.3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 57087,
+   "git_blob_sha": "b33df00b431276ffe5321b1d89d04eb9e1ab4be2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d702f0260a7e71237bbf5cf2b9bd0730db01a6e4c465a13aa7f4d730fd00404"
+  },
+  {
+   "path": "mechanical/stl/flaps/flap_9_9_..3mf",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 200178,
+   "git_blob_sha": "f3ede412cb541e019ff94498b55dc48bf1c5417d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f94c016a4f181c22e01d27f129ee6811959352f4a95a8931c3f3145c892d77e7"
+  },
+  {
+   "path": "tools/assembly_guide/assembly-guide.md.tmpl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 21405,
+   "git_blob_sha": "8ac296d21a716e126da9b92c94ba790d87c255fa",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c21b44174ebb5fb129c5250052ca6e86242d17aa8b3686c3b875f0283d4d4bf3"
+  },
+  {
+   "path": "tools/assembly_guide/fasteners.json",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1329,
+   "git_blob_sha": "cbef96f23e55ad4cbd9c5b62bb2e6a3c26164dfb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d22082f2b19aa70119028c985d43dcbdac1392c7ad7a5cac664b79f6a2e3132"
+  },
+  {
+   "path": "tools/generate_assembly_guide.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 58961,
+   "git_blob_sha": "0e4505a69b0715feea5e9e0db11eb4011423e282",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "09897c4d0a0c4ed4ecf52550cba1706c5e1b9d0ed671faea0a95b96d3c752f39"
+  },
+  {
+   "path": "tools/generate_flaps.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 20679,
+   "git_blob_sha": "44c4fa5f3cff154a557d13d96b95f58eb1985981",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "49cfc97163daa71a44e29f60ee726f11232316321b088e4fbcabb6046e161159"
+  },
+  {
+   "path": "tools/release.sh",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 6004,
+   "git_blob_sha": "3a9756b6e80801b42d31a161d9fd8fb994697513",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9613222438bbd31880f0e0cdb3c33d34a7876a39bda850b29e665df71227e96a"
+  },
+  {
+   "path": "tools/release/README.md.tmpl",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 1732,
+   "git_blob_sha": "d757f9d58af87180e0d2412e53d73ef9c74b9973",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ec66c5fdae434e9e25ae761b0237730782b5fc86a94d36cd277acc3b0efb4ac4"
+  },
+  {
+   "path": "tools/release/kit.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 9538,
+   "git_blob_sha": "7764cf8d30e807beae26d818ec3e758b714a7b42",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "871b8b2e6e3b1c891e6c8bdb24823e4aa1f0d83fa21233ecda70707b1e89bd34"
+  },
+  {
+   "path": "tools/release/test_kit.py",
+   "repo": "ivan-marchand/openflaps",
+   "bytes": 10334,
+   "git_blob_sha": "38f497ede564dc0d0d2f418895ab4d23f491926d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "571678b99a1d4bd963822905facc85e3dcf1002d3bf34e38e9e1ee3b3a37dc44"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [
+  {
+   "path": ".github/workflows/attiny-host-tests.yml",
+   "bytes": 572
+  },
+  {
+   "path": ".github/workflows/attiny-sim-build.yml",
+   "bytes": 1309
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 52330
+  }
+ ],
+ "excluded_reason": "openflaps: CI workflows and the AI-assistant notes file are developer tooling, not needed to build the display"
+}
