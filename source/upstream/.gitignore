@@ -1,0 +1,52 @@
+# JetBrains IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# MicroPython credentials (never commit WiFi passwords or API keys)
+firmware/pico/wifi_config.json
+firmware/pico/api_config.json
+firmware/pico/timezone_config.json
+firmware/pico/location_config.json
+firmware/pico/max_concurrent_modules_config.json
+firmware/pico/layout_config.json
+firmware/pico/reminders_config.json
+firmware/pico/refresh_config.json
+
+# MicroPython runtime files for POST /api/firmware/update
+firmware/pico/firmware_update.zip
+firmware/pico/firmware_manifest.json
+
+# macOS
+.DS_Store
+
+# PlatformIO host test build
+firmware/attiny84/test-host/.pio/
+
+# emscripten simulator build output
+firmware/attiny84/sim/web/sim.wasm.js
+
+# MCP server secrets/state
+mcp-server/.env
+mcp-server/data/
+mcp-server/.venv/
+*.egg-info/
+
+# Precompiled app.py, built by deploy.sh
+firmware/pico/app.mpy
+
+# mpy-cross venv bootstrapped by deploy.sh
+firmware/pico/.mpy-cross-venv/
+
+# ATtiny84 firmware build output (upload.sh)
+firmware/attiny84/build/
+
+# Release builds (tools/release.sh) and its markdown-pdf venv
+/release/
+tools/release/.venv/
+
+# Vite dependency cache
+frontend/.vite/
